@@ -11,6 +11,10 @@ This project started as an embedded systems and firmware engineering exercise ar
 - **Custom LCD Waveform & Status UI:** Programming 8 CGRAM slots (`0`–`7`) on a 16x2 LCD to render a scrolling analog-style signal trace alongside cumulative `kWh`, projected 2-hour consumption, frequency (`Hz`), and `L`/`M`/`H` load classification.
 - **Hardware Polarity & Tooling Pitfalls:** Catching and fixing Wokwi common-cathode RGB LED polarity (`"common": "cathode"`), avoiding `snprintf` format-truncation warnings under `-Werror=format-truncation=`, and configuring VS Code IntelliSense for Xtensa (`xtensa-esp32-elf-gcc`) instead of host x86 GCC.
 
+## Simulation Preview
+
+![Wokwi Socket Monitor Simulation](/wokwi_sim.png)
+
 ## How It Works
 
 1. **Custom PZEM-004T Chip (`pzem004t.chip.c` -> `pzem004t.chip.wasm`):**
