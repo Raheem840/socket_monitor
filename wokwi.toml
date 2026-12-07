@@ -1,0 +1,10 @@
+[wokwi]
+version = 1
+elf = "build/socket_monitor.elf"
+firmware = "build/socket_monitor.bin"
+gdbServerPort = 3333
+
+[[chip]]
+name = "pzem004t"
+binary = "pzem004t.chip.wasm"
+json = "pzem004t.chip.json"

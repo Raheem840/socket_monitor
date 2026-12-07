@@ -1,0 +1,5 @@
+{
+  "name": "PZEM-004T v3.0",
+  "author": "Raheem Stone",
+  "pins": ["VCC", "GND", "TX", "RX"]
+}
